@@ -1,6 +1,8 @@
-# In the `maincpp.cpp` code the following functionalities exist:
+## In the `maincpp.cpp` code the following functionalities exist:
 
-#### The following two functions generate problem parameters randomly based on the details specified in `Input.csv` for the KR > 0 Scenario:
+#### Instance Type I:
+
+The following two functions generate problem parameters randomly based on the details specified in `Input.csv` for the KR > 0 Scenario:
 
 * `testDataGenerator.GenerateAndTestProblemsWithKR()`
 * `testDataGenerator.GenerateAndTestProblemsNoKR()`
@@ -36,13 +38,17 @@ By implementing the following steps:
 
         * WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
 
-#### The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of doing sensitivity analysis:
+#### Instance Type II:
+
+The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of doing sensitivity analysis:
 
 * `testDataGenerator.SenesitivityAnalysisWithSAA()`
 Similar the above five steps, only the third step is limited to one of the solvers.
 
 
-#### The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of calculating statistical Upper Bound for each problem instance:
+#### Instance Type III:
+
+The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of calculating statistical Upper Bound for each problem instance:
 
 * `testDataGenerator.UpperBoundEstimateForSAAtest()`
 
@@ -50,7 +56,9 @@ By implementing the following steps:
    1. Generating random problem instances 
    2. Estimate Statistical Upper Bound
 
-#### The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of testing the Heuristic Solution Approach for the KR = 0 Scenario
+#### Instance Type IV:
+
+The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of testing the Heuristic Solution Approach for the KR = 0 Scenario
 
 * `testDataGenerator.TestHeuristicNoKR()`
 

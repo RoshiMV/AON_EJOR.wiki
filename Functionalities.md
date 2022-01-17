@@ -1,6 +1,8 @@
-## In the `maincpp.cpp` code the following functionalities exist:
+## Instance Genration Types:
 
-#### Instance Type I:
+In the `maincpp.cpp` code the following functionalities exist.
+
+#### Instance Type I
 
 The following two functions generate problem parameters randomly based on the details specified in `Input.csv` for the KR > 0 Scenario:
 
@@ -38,7 +40,7 @@ By implementing the following steps:
 
         * WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
 
-#### Instance Type II:
+#### Instance Type II
 
 The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of doing sensitivity analysis:
 
@@ -46,7 +48,7 @@ The following function generates problem parameters randomly based on the detail
 Similar the above five steps, only the third step is limited to one of the solvers.
 
 
-#### Instance Type III:
+#### Instance Type III
 
 The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of calculating statistical Upper Bound for each problem instance:
 
@@ -56,7 +58,7 @@ By implementing the following steps:
    1. Generating random problem instances 
    2. Estimate Statistical Upper Bound
 
-#### Instance Type IV:
+#### Instance Type IV
 
 The following function generates problem parameters randomly based on the details specified in `Input.csv` for the purpose of testing the Heuristic Solution Approach for the KR = 0 Scenario
 

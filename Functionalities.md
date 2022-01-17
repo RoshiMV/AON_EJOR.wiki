@@ -45,6 +45,7 @@ Similar the above five steps, only the third step is limited to one of the solve
 **The following function for generating examples for the purpose of calculating statistical Upper Bound for each problem instance:**
 
 * `testDataGenerator.UpperBoundEstimateForSAAtest()`
+
 By implementing the following steps: 
    1. Generating random problem instances 
    2. Estimate Statistical Upper Bound
@@ -52,6 +53,7 @@ By implementing the following steps:
 **The following function for generating examples for the purpose of testing the Heuristic Solution Approach for the KR = 0 Scenario**
 
 * `testDataGenerator.TestHeuristicNoKR()`
+
 By implementing the following steps:
    1. Generating random problem instances 
    2. Write Models in gams to solve the problem using the Heuristic Solution Approach for the case of KR = 0

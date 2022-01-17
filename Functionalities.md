@@ -15,17 +15,26 @@ By implementing the following steps:
 
         > WriteExactModelsInGamsWithKRConopt in folder `InstancesExactGamsWithKRConopt`: This will generate gams codes for solving the problem 
           optimally using Conopt solver.
-        * WriteExactModelsInGamsWithKRLindoglobal in folder `InstancesExactGamsWithKRLindoglobal`: This will generate gams codes for solving 
+
+        > WriteExactModelsInGamsWithKRLindoglobal in folder `InstancesExactGamsWithKRLindoglobal`: This will generate gams codes for solving 
           the problem optimally using Lindoglobal solver.
-        * WriteExactGAMSBatchFile in folder InstancesExactGamsWithKRIPOPT`: This will generate gams codes for running gams codes generated in 
+
+        > WriteExactGAMSBatchFile in folder InstancesExactGamsWithKRIPOPT`: This will generate gams codes for running gams codes generated in 
           the previous steps in batch.
+
    4. Generating SAA Models to be solved by gams:
-        * WriteSAAModelsInGams in folder `InstancesSAA`
-        * WriteSaaGAMSBatchFile in folder InstancesSAA`
-        * WriteSaaGAMSBatchBatchFile in folder `InstancesSAA`
+
+        > WriteSAAModelsInGams in folder `InstancesSAA`
+
+        > WriteSaaGAMSBatchFile in folder InstancesSAA`
+
+        > WriteSaaGAMSBatchBatchFile in folder `InstancesSAA`
+
    5. Write Models in gams to solve the problem using the Iterative Heuristic Solution Approach:
-        * WriteHeuristicModelsGamsWithKR_ApproximateIterative in folder `InstancesHeuristic`
-        * WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
+
+        > WriteHeuristicModelsGamsWithKR_ApproximateIterative in folder `InstancesHeuristic`
+
+        > WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
 
 **The following function for generating examples for the purpose of doing sensitivity analysis:** 
 

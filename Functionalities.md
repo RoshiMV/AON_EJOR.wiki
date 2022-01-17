@@ -19,8 +19,8 @@ By implementing the following steps:
           the previous steps in batch.
    * Generating SAA Models to be solved by gams:
         * WriteSAAModelsInGams in folder `InstancesSAA`
-	* WriteSaaGAMSBatchFile in folder InstancesSAA`
+        * WriteSaaGAMSBatchFile in folder InstancesSAA`
         * WriteSaaGAMSBatchBatchFile in folder `InstancesSAA`
    * Write Models in gams to solve the problem using the Iterative Heuristic Solution Approach:
         * WriteHeuristicModelsGamsWithKR_ApproximateIterative in folder `InstancesHeuristic`
-	* WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
+        * WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`

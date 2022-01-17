@@ -16,4 +16,4 @@ The `Input.csv` file contains the information about problem parameters and speci
 * `ciUB` : Purchasing cost - Upper Bound	
 * `piLB` : Probability of supplier availability - Lower Bound
 * `piUB` : Probability of supplier availability	- Upper Bound
-* `numInstances` :
+* `numInstances` : Number of sample instances to generate with the above specifications

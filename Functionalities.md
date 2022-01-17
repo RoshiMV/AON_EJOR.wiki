@@ -1,5 +1,6 @@
-In the `maincpp.cpp` code the following functionalities exsit:
+In the `maincpp.cpp` code the following functionalities exist:
 
+###########
 The following two functions generate problem parameters randomly based on the details specified in `Input.csv`: 
 
 * `testDataGenerator.GenerateAndTestProblemsWithKR()`
@@ -24,3 +25,7 @@ By implementing the following steps:
    * Write Models in gams to solve the problem using the Iterative Heuristic Solution Approach:
         * WriteHeuristicModelsGamsWithKR_ApproximateIterative in folder `InstancesHeuristic`
         * WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
+
+The following function 
+
+* `testDataGenerator.SenesitivityAnalysisWithSAA()`

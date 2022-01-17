@@ -9,9 +9,11 @@ By implementing the following steps:
    1. Generating random problem instances 
    2. Writing problem instance files in folder `InstancesSAA`
    3. Generating Exact Models with KR > 0:
+
         > WriteExactModelsInGamsWithKRIPOPT in folder `InstancesExactGamsWithKRIPOPT` : This will generate gams codes for solving the problem 
           optimally using IPOPT solver.
-        * WriteExactModelsInGamsWithKRConopt in folder `InstancesExactGamsWithKRConopt`: This will generate gams codes for solving the problem 
+
+        > WriteExactModelsInGamsWithKRConopt in folder `InstancesExactGamsWithKRConopt`: This will generate gams codes for solving the problem 
           optimally using Conopt solver.
         * WriteExactModelsInGamsWithKRLindoglobal in folder `InstancesExactGamsWithKRLindoglobal`: This will generate gams codes for solving 
           the problem optimally using Lindoglobal solver.

@@ -49,7 +49,7 @@ By implementing the following steps:
    1. Generating random problem instances 
    2. Estimate Statistical Upper Bound
 
-**The**
+**The following function for generating examples for the purpose of testing the Heuristic Solution Approach for the KR = 0 Scenario**
 
 * `testDataGenerator.TestHeuristicNoKR()`
 By implementing the following steps:

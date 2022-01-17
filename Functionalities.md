@@ -25,6 +25,6 @@ By implementing the following steps:
         * WriteHeuristicModelsGamsWithKR_ApproximateIterative in folder `InstancesHeuristic`
         * WriteApproxHeuristicGAMSBatchFile in folder `InstancesHeuristic`
 
-** The following function ** 
+**The following function** 
 
 * `testDataGenerator.SenesitivityAnalysisWithSAA()`

@@ -11,11 +11,11 @@ By implementing the following steps:
    * Generating Exact Models with KR > 0:
         * WriteExactModelsInGamsWithKRIPOPT in folder `InstancesExactGamsWithKRIPOPT` : This will generate gams codes for solving the problem 
           optimally using IPOPT solver.
-	* WriteExactModelsInGamsWithKRConopt in folder `InstancesExactGamsWithKRConopt`: This will generate gams codes for solving the problem 
+        * WriteExactModelsInGamsWithKRConopt in folder `InstancesExactGamsWithKRConopt`: This will generate gams codes for solving the problem 
           optimally using Conopt solver.
-	* WriteExactModelsInGamsWithKRLindoglobal in folder `InstancesExactGamsWithKRLindoglobal`: This will generate gams codes for solving 
+        * WriteExactModelsInGamsWithKRLindoglobal in folder `InstancesExactGamsWithKRLindoglobal`: This will generate gams codes for solving 
           the problem optimally using Lindoglobal solver.
-	* WriteExactGAMSBatchFile in folder InstancesExactGamsWithKRIPOPT`: This will generate gams codes for running gams codes generated in 
+        * WriteExactGAMSBatchFile in folder InstancesExactGamsWithKRIPOPT`: This will generate gams codes for running gams codes generated in 
           the previous steps in batch.
    * Generating SAA Models to be solved by gams:
         * WriteSAAModelsInGams in folder `InstancesSAA`
